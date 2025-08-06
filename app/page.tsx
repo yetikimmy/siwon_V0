@@ -1,4 +1,4 @@
-import KoreanNameForm from "../korean-name-form"
+import KoreanNameForm from "@/components/korean/form"
 
 export default function Page() {
   return (
